@@ -3,6 +3,7 @@
 
 
 **Comandi** ☼
+
 MOVIMENTO - Freccette direzionali ( ↑ ↓ ← → )
 
 CONFERMA  - Tasto invio o SPACE-BAR 
@@ -22,6 +23,7 @@ Avanzando nel gioco, si otterrà l'accesso a nuove stanze e si proseguirà a liv
 SIETE PRONTI AD INTRAPRENDERE UN'INCREDIBILE AVVENTURA CON LO SCOPO DI SALVARE IL MAXWELL ?!
 
 **MATERIE TRATTATE**
+
 Sistemi e Reti | Matematica | Inglese | Storia | Italiano | Gestione Progetto
 
 
