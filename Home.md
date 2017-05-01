@@ -12,7 +12,8 @@ CORSA     - Tasto Shift
 MENU'     - Tasto ESC durante il gioco (il tasto ESC permette di tornare indietro nelle restanti occasioni)
 
 
-**DESCRIZIONE ** ☼
+
+**DESCRIZIONE** ☼
 
 Il  gioco è ambientato al Maxwell di Nichelino, in una dimensione parellela generata dagli antagonisti del gioco.
 Lo scopo è quello di liberare i professori intrappolati in varie stanze risolvendo quiz scolastici; liberando i professori si otterranno ricompense e un pezzo di chiave.
