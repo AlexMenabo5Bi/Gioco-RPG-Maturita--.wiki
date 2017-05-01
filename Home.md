@@ -4,8 +4,11 @@
 
 **Comandi** ☼
 MOVIMENTO - Freccette direzionali ( ↑ ↓ ← → )
+
 CONFERMA  - Tasto invio o SPACE-BAR 
+
 CORSA     - Tasto Shift
+
 MENU'     - Tasto ESC durante il gioco (il tasto ESC permette di tornare indietro nelle restanti occasioni)
 
 
