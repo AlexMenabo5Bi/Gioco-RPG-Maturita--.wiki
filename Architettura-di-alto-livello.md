@@ -6,7 +6,7 @@ Con due pezzi di chiave si ottiene la chiave completa.
 Con una chiave completa, si accede ad un cristallo fondamentale allo svolgimento del gioco e della trama.
 
 
-**SISTEMI E RETI **
+**SISTEMI E RETI**
 
 
 QUIZ CRITTOGRAFIA/ QUIZ INDIRIZZO IP/ QUIZ NAT DINAMICO E STATICO
